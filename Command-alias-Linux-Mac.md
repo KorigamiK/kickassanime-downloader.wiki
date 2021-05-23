@@ -3,5 +3,5 @@
 ## Add this to your `.bashrc file`
 
 ```
-alias kaa='cd /home/origami/Documents/kickassanime-downloader/ && python3 cli.py $@'
+alias kaa='cd /home/Path/to/kickassanime-downloader/ && python3 cli.py $@'
 ```
