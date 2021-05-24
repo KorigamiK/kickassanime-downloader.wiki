@@ -11,5 +11,5 @@ Since, I wouldn't want to permanently change the registry for the aliases withou
 
 ### Contents of Alias.bat file:
 ```
-DOSKEY kaa='cd "C:\Path\To\kickassanime-downloader\" && python cli.py $*'
+doskey kaa=cd "C:\path\to\kickassanime-downloader\" ^& python cli.py $*
 ```
