@@ -3,5 +3,5 @@
 ## Add this to your `.bashrc file`
 
 ```
-alias kaa='cur=`pwd` && cd /home/Path/to/kickassanime-downloader/ && python3 cli.py $@ && cd $cur'
+alias kaa='f(){ pushd /home/Path/to/kickassanime-downloader/ > /dev/null && python3 cli.py "$@"; popd > /dev/null; unset -f f; }; f'
 ```
