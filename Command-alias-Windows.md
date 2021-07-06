@@ -13,8 +13,10 @@ Since, I wouldn't want to permanently change the registry for the aliases withou
 ### Contents of kaa.bat file:
 ```
 @echo off
+SET var=%cd%
 cd "C:\path\to\kickassanime-downloader"
 python cli.py %*
+cd %var%
 ```
 
 Try to run `kaa` in cmd to test if it worked.
